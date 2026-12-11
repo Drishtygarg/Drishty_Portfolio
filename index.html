@@ -1,890 +1,258 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
-    <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-
-    <title>Drishty Garg | Software Developer</title>
-
-    <meta name="description"
-          content="Official Portfolio of Drishty Garg - Software Developer | Java | Python | Web Developer | AWS Cloud Practitioner">
-
-    <meta name="keywords"
-          content="Drishty Garg, Portfolio, Software Developer, Java Developer, Python Developer, Web Developer">
-
-    <meta name="author"
-          content="Drishty Garg">
-
-    <!-- Google Font -->
-
-    <link rel="preconnect"
-          href="https://fonts.googleapis.com">
-
-    <link rel="preconnect"
-          href="https://fonts.gstatic.com"
-          crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
-          rel="stylesheet">
-
-    <!-- Remix Icons -->
-
-    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css"
-          rel="stylesheet">
-
-    <!-- CSS -->
-
-    <link rel="stylesheet"
-          href="style.css">
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Drishty Garg, Information Technology undergraduate and aspiring software engineer.">
+  <meta name="author" content="Drishty Garg">
+  <meta name="theme-color" content="#f6f1eb">
+  <title>Drishty Garg | Aspiring Software Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
+  <div class="page-glow page-glow-one" aria-hidden="true"></div>
+  <div class="page-glow page-glow-two" aria-hidden="true"></div>
 
-<!--================ LOADER ================-->
+  <header class="header" id="top">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="#home" aria-label="Drishty Garg home">Drishty Garg<span>.</span></a>
+      <button class="menu-btn" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-menu">
+        <i class="ri-menu-3-line" aria-hidden="true"></i>
+      </button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Journey</a></li>
+        <li><a href="#certifications">Certificates</a></li>
+        <li><a href="#contact" class="nav-contact">Let's talk <i class="ri-arrow-up-right-line"></i></a></li>
+      </ul>
+    </nav>
+  </header>
 
-<div id="loader">
+  <main>
+    <section id="home" class="hero section-shell">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="eyebrow"><span class="eyebrow-line"></span> HELLO, I'M DRISHTY</div>
+          <h1>Turning ideas<br>into <span class="gradient-text">useful experiences.</span></h1>
+          <div class="role-line"><span class="role-prefix">I am an</span> <span id="typing-text" aria-live="polite">Aspiring Software Engineer</span><span class="typing-cursor">|</span></div>
+          <p class="hero-description">An Information Technology undergraduate who enjoys building practical applications, exploring new technologies, and solving problems through code.</p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">Explore my work <i class="ri-arrow-right-up-line"></i></a>
+            <a href="assets/Resume.pdf" download class="btn btn-quiet">Download resume <i class="ri-download-line"></i></a>
+          </div>
+          <div class="hero-socials" aria-label="Social links">
+            <a href="https://github.com/Drishtygarg" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="ri-github-fill"></i></a>
+            <a href="https://www.linkedin.com/in/drishty-garg-25637031d" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="ri-linkedin-box-fill"></i></a>
+            <a href="mailto:drishtygarg18@gmail.com" aria-label="Email"><i class="ri-mail-line"></i></a>
+            <span class="social-note">Find me around the web</span>
+          </div>
+        </div>
+        <div class="hero-visual reveal reveal-delay">
+          <div class="portrait-backdrop"></div>
+          <div class="portrait-frame"><img src="assets/profile.jpg" alt="Portrait of Drishty Garg"></div>
+          <div class="floating-note note-top"><span class="note-icon"><i class="ri-code-s-slash-line"></i></span><span><strong>Curious mind</strong><small>Always learning</small></span></div>
+          <div class="floating-note note-bottom"><span class="availability-dot"></span><span><strong>Open to opportunities</strong><small>Internships & collaboration</small></span></div>
+          <span class="visual-sparkle sparkle-one">✳</span><span class="visual-sparkle sparkle-two">✦</span>
+        </div>
+      </div>
+      <div class="container hero-bottom"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>01 / 06</span></div>
+    </section>
 
-    <div class="spinner"></div>
+    <section id="about" class="section section-shell">
+      <div class="container">
+        <div class="section-heading reveal"><p class="eyebrow">A LITTLE INTRODUCTION</p><h2>More than just <span class="gradient-text">code.</span></h2><p class="section-subtitle">A curious learner with an interest in building things that are useful, thoughtful, and easy to use.</p></div>
+        <div class="about-layout">
+          <div class="about-copy surface-card reveal"><span class="card-kicker">ABOUT ME</span><p>I am an Information Technology undergraduate with practical experience in Java, Python, HTML, CSS, JavaScript, MySQL, and AWS Cloud fundamentals. I enjoy creating user-friendly applications and continuously improving my technical skills through real-world projects.</p><p>My interests include Software Development, Data Analytics, Cloud Computing, Database Design, and Modern Web Technologies.</p><div class="about-signoff">Learning by building <span>✳</span></div></div>
+          <div class="stats-grid reveal reveal-delay">
+            <article class="stat-card"><span class="stat-icon"><i class="ri-graduation-cap-line"></i></span><strong>B.Tech</strong><span>Information Technology</span></article>
+            <article class="stat-card"><span class="stat-icon"><i class="ri-building-2-line"></i></span><strong>AKTU</strong><span>University</span></article>
+            <article class="stat-card"><span class="stat-icon"><i class="ri-medal-line"></i></span><strong>8.05</strong><span>Current SGPA listed</span></article>
+            <article class="stat-card"><span class="stat-icon"><i class="ri-folder-code-line"></i></span><strong>6+</strong><span>Projects</span></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section section-tinted section-shell">
+      <div class="container">
+        <div class="section-heading reveal"><p class="eyebrow">MY TOOLKIT</p><h2>Technical <span class="gradient-text">skills.</span></h2><p class="section-subtitle">Technologies and tools I have worked with during learning and project development.</p></div>
+        <div class="skills-grid">
+          <article class="skill-card surface-card reveal"><div class="skill-card-head"><span class="skill-icon"><i class="ri-code-s-slash-line"></i></span><span class="skill-index">01</span></div><h3>Programming</h3><div class="tech-tags"><span>Java</span><span>Python</span><span>C</span><span>C++</span><span>JavaScript</span></div></article>
+          <article class="skill-card surface-card reveal reveal-delay"><div class="skill-card-head"><span class="skill-icon"><i class="ri-layout-4-line"></i></span><span class="skill-index">02</span></div><h3>Frontend</h3><div class="tech-tags"><span>HTML5</span><span>CSS3</span><span>Responsive Design</span><span>UI/UX</span></div></article>
+          <article class="skill-card surface-card reveal"><div class="skill-card-head"><span class="skill-icon"><i class="ri-database-2-line"></i></span><span class="skill-index">03</span></div><h3>Database</h3><div class="tech-tags"><span>MySQL</span><span>SQL</span><span>DBMS</span><span>JDBC</span></div></article>
+          <article class="skill-card surface-card reveal reveal-delay"><div class="skill-card-head"><span class="skill-icon"><i class="ri-cloud-line"></i></span><span class="skill-index">04</span></div><h3>Cloud & tools</h3><div class="tech-tags"><span>AWS</span><span>Git</span><span>GitHub</span><span>VS Code</span><span>Maven</span><span>Tableau</span><span>MS Excel</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section section-shell">
+      <div class="container">
+        <div class="section-heading reveal"><p class="eyebrow">SELECTED WORK</p><h2>Things I've <span class="gradient-text">built.</span></h2><p class="section-subtitle">A selection of academic and personal projects where I have put my learning into practice.</p></div>
+        
+<div class="project-grid">
+
+  <!-- 01. ChemWise -->
+  <article class="project-card surface-card reveal">
+    <div class="project-topline">
+      <span class="project-number">01 / PROJECT</span>
+      <i class="ri-arrow-up-right-line project-arrow"></i>
+    </div>
+    <div class="project-art art-lilac">
+      <i class="ri-flask-line"></i>
+      <span>AI · CHEMISTRY · LEARNING</span>
+    </div>
+    <h3>ChemWise</h3>
+    <p>AI-powered chemistry learning platform designed to make chemistry easier through interactive learning and AI-powered assistance.</p>
+    <div class="project-tech">
+      <span>Python</span>
+      <span>Flask</span>
+      <span>SQLite</span>
+      <span>Google Gemini API</span>
+      <span>HTML</span>
+      <span>CSS</span>
+      <span>JavaScript</span>
+    </div>
+  </article>
+
+  <!-- 02. TiXNovA -->
+  <article class="project-card surface-card reveal reveal-delay">
+    <div class="project-topline">
+      <span class="project-number">02 / PROJECT</span>
+      <i class="ri-arrow-up-right-line project-arrow"></i>
+    </div>
+    <div class="project-art art-blue">
+      <i class="ri-ticket-2-line"></i>
+      <span>SMART · SECURE · TICKETING</span>
+    </div>
+    <h3>TiXNovA</h3>
+    <p>Smart ticketing platform designed to prevent ticket scalping through dynamic QR codes, secure ticket validation, OTP authentication and server-side verification.</p>
+    <div class="project-tech">
+      <span>Python</span>
+      <span>Flask</span>
+      <span>QR Code</span>
+      <span>OTP Authentication</span>
+    </div>
+  </article>
+
+  <!-- 03. Expense Tracker -->
+  <article class="project-card surface-card reveal">
+    <div class="project-topline">
+      <span class="project-number">03 / PROJECT</span>
+      <i class="ri-arrow-up-right-line project-arrow"></i>
+    </div>
+    <div class="project-art art-lilac">
+      <i class="ri-wallet-3-line"></i>
+      <span>TRACK · PLAN · REVIEW</span>
+    </div>
+    <h3>Expense Tracker System</h3>
+    <p>Desktop application built using Core Java, MySQL, JDBC and Maven for managing income, expenses, reminders, budgets and payment history.</p>
+    <div class="project-tech">
+      <span>Java</span><span>MySQL</span><span>JDBC</span><span>Maven</span>
+    </div>
+  </article>
+
+  <!-- 04. Weather Application -->
+  <article class="project-card surface-card reveal reveal-delay">
+    <div class="project-topline">
+      <span class="project-number">04 / PROJECT</span>
+      <i class="ri-arrow-up-right-line project-arrow"></i>
+    </div>
+    <div class="project-art art-blue">
+      <i class="ri-cloud-sun-line"></i>
+      <span>WEATHER · LIVE DATA</span>
+    </div>
+    <h3>Weather Application</h3>
+    <p>Responsive weather application using OpenWeather API that displays real-time weather, humidity, wind speed and temperature.</p>
+    <div class="project-tech">
+      <span>HTML</span><span>CSS</span><span>JavaScript</span><span>API</span>
+    </div>
+  </article>
+
+  <!-- 05. Portfolio Website -->
+  <article class="project-card surface-card reveal">
+    <div class="project-topline">
+      <span class="project-number">05 / PROJECT</span>
+      <i class="ri-arrow-up-right-line project-arrow"></i>
+    </div>
+    <div class="project-art art-peach">
+      <i class="ri-window-line"></i>
+      <span>DESIGN · DEVELOP</span>
+    </div>
+    <h3>Portfolio Website</h3>
+    <p>Personal portfolio showcasing projects, certifications, technical skills and professional interests.</p>
+    <div class="project-tech">
+      <span>HTML</span><span>CSS</span><span>JavaScript</span>
+    </div>
+  </article>
+
+  <!-- 06. Annual Sales Analysis -->
+  <article class="project-card surface-card reveal reveal-delay">
+    <div class="project-topline">
+      <span class="project-number">06 / PROJECT</span>
+      <i class="ri-arrow-up-right-line project-arrow"></i>
+    </div>
+    <div class="project-art art-green">
+      <i class="ri-bar-chart-box-line"></i>
+      <span>DATA · INSIGHTS</span>
+    </div>
+    <h3>Annual Sales Data Analysis</h3>
+    <p>Performed data cleaning, visualization and exploratory data analysis using Python, Pandas and Matplotlib.</p>
+    <div class="project-tech">
+      <span>Python</span><span>Pandas</span><span>Matplotlib</span><span>Excel</span>
+    </div>
+  </article>
 
 </div>
 
-<!--================ PARTICLES ================-->
+        <p class="project-footnote"><i class="ri-information-line"></i> Project repository and live-demo links can be added once the correct URLs are confirmed.</p>
+      </div>
+    </section>
 
-<div id="particles"></div>
-
-<!--================ HEADER ================-->
-
-<header class="header">
-
-    <nav class="nav container">
-
-        <a href="#" class="logo">
-            Drishty Garg
-        </a>
-
-        <ul class="nav-menu">
-
-            <li><a href="#home">Home</a></li>
-
-            <li><a href="#about">About</a></li>
-
-            <li><a href="#skills">Skills</a></li>
-
-            <li><a href="#experience">Experience</a></li>
-
-            <li><a href="#projects">Projects</a></li>
-
-            <li><a href="#certifications">Certificates</a></li>
-
-            <li><a href="#contact">Contact</a></li>
-
-        </ul>
-
-        <div class="menu-btn">
-
-            <i class="ri-menu-3-line"></i>
-
+    <section id="experience" class="section section-tinted section-shell">
+      <div class="container">
+        <div class="section-heading reveal"><p class="eyebrow">MY JOURNEY</p><h2>Learning through <span class="gradient-text">experience.</span></h2><p class="section-subtitle">A snapshot of my academic journey and professional exposure.</p></div>
+        <div class="journey-grid">
+          <div class="journey-column reveal"><div class="journey-label"><i class="ri-briefcase-4-line"></i> EXPERIENCE</div><article class="journey-card surface-card"><span class="journey-date">September 2025 – November 2025</span><h3>Data Analytics Intern</h3><h4>Jyesta Corporate Entity</h4><p>Worked on data cleaning, dataset analysis, report generation and visualization. Gained practical exposure to analytics workflows and business insights.</p></article></div>
+          <div class="journey-column reveal reveal-delay"><div class="journey-label"><i class="ri-graduation-cap-line"></i> EDUCATION</div><article class="journey-card surface-card"><span class="journey-date">2023 – 2027</span><h3>B.Tech Information Technology</h3><h4>Dr. K. N. Modi Institute of Engineering & Technology</h4><p>Pursuing Information Technology with focus on Software Development, Web Technologies, DBMS, Cloud Computing and Data Analytics.</p></article></div>
         </div>
-
-    </nav>
-
-</header>
-
-<!--================ HERO ================-->
-
-<section id="home" class="hero">
-
-    <div class="hero-container container">
-
-        <div class="hero-left">
-
-            <p class="hero-intro">
-
-                Hello, I'm
-
-            </p>
-
-            <h1>
-
-                Drishty Garg
-
-            </h1>
-
-            <h2>
-
-                Software Developer
-
-            </h2>
-
-            <div class="typing">
-
-                <span id="typing-text"></span>
-
-            </div>
-
-            <p class="hero-description">
-
-                Passionate Information Technology undergraduate focused on
-                building modern web applications, solving real-world
-                problems, and continuously learning new technologies.
-
-            </p>
-
-            <div class="hero-buttons">
-
-                <a href="#projects"
-                   class="btn primary">
-
-                    View Projects
-
-                </a>
-
-                <a href="assets/resume.pdf"
-                   download
-                   class="btn secondary">
-
-                    Download Resume
-
-                </a>
-
-            </div>
-
-            <div class="social-icons">
-
-                <a href="https://github.com/Drishtygarg"
-                   target="_blank">
-
-                    <i class="ri-github-fill"></i>
-
-                </a>
-
-                <a href="https://www.linkedin.com/in/drishty-garg-25637031d"
-                   target="_blank">
-
-                    <i class="ri-linkedin-box-fill"></i>
-
-                </a>
-
-                <a href="mailto:drishtygarg18@gmail.com">
-
-                    <i class="ri-mail-fill"></i>
-
-                </a>
-
-            </div>
-
-        </div>
-
-        <div class="hero-right">
-
-            <div class="hero-image">
-
-                <img src="assets/profile.jpg"
-                     alt="Drishty Garg">
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-<!--================ ABOUT ================-->
-
-<section id="about"
-         class="about section">
-
-    <div class="container">
-
-        <div class="section-title">
-
-            <h2>
-
-                About Me
-
-            </h2>
-
-            <span></span>
-
-        </div>
-
-        <div class="about-content">
-
-            <div class="about-text">
-
-                <p>
-
-                    I am an Information Technology undergraduate with
-                    practical experience in Java, Python, HTML, CSS,
-                    JavaScript, MySQL, and AWS Cloud fundamentals.
-                    I enjoy creating user-friendly applications and
-                    continuously improving my technical skills through
-                    real-world projects.
-
-                </p>
-
-                <p>
-
-                    My interests include Software Development,
-                    Data Analytics, Cloud Computing,
-                    Database Design, and Modern Web Technologies.
-
-                </p>
-
-            </div>
-
-            <div class="about-cards">
-
-                <div class="card">
-
-                    <h3>
-
-                        Education
-
-                    </h3>
-
-                    <p>
-
-                        B.Tech Information Technology
-
-                    </p>
-
-                </div>
-
-                <div class="card">
-
-                    <h3>
-
-                        University
-
-                    </h3>
-
-                    <p>
-
-                        AKTU
-
-                    </p>
-
-                </div>
-
-                <div class="card">
-
-                    <h3>
-
-                        Current SGPA
-
-                    </h3>
-
-                    <p>
-
-                        8.05
-
-                    </p>
-
-                </div>
-
-                <div class="card">
-
-                    <h3>
-
-                        Projects
-
-                    </h3>
-
-                    <p>
-
-                        4+
-
-                    </p>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-<!--================ SKILLS START HERE ================-->
-<!--================ SKILLS ================-->
-
-<section id="skills" class="skills section">
-
-    <div class="container">
-
-        <div class="section-title">
-
-            <h2>Technical Skills</h2>
-
-            <span></span>
-
-        </div>
-
-        <div class="skills-grid">
-
-            <div class="skill-card">
-                <i class="ri-code-s-slash-line"></i>
-                <h3>Programming</h3>
-
-                <div class="skill">
-                    <span>Java</span>
-                    <div class="bar"><div style="width:90%"></div></div>
-                </div>
-
-                <div class="skill">
-                    <span>Python</span>
-                    <div class="bar"><div style="width:85%"></div></div>
-                </div>
-
-                <div class="skill">
-                    <span>C</span>
-                    <div class="bar"><div style="width:80%"></div></div>
-                </div>
-
-                <div class="skill">
-                    <span>C++</span>
-                    <div class="bar"><div style="width:75%"></div></div>
-                </div>
-
-                <div class="skill">
-                    <span>JavaScript</span>
-                    <div class="bar"><div style="width:82%"></div></div>
-                </div>
-
-            </div>
-
-            <div class="skill-card">
-
-                <i class="ri-layout-4-line"></i>
-
-                <h3>Frontend</h3>
-
-                <div class="tech-tags">
-
-                    <span>HTML5</span>
-                    <span>CSS3</span>
-                    <span>Responsive Design</span>
-                    <span>UI/UX</span>
-
-                </div>
-
-            </div>
-
-            <div class="skill-card">
-
-                <i class="ri-database-2-line"></i>
-
-                <h3>Database</h3>
-
-                <div class="tech-tags">
-
-                    <span>MySQL</span>
-                    <span>SQL</span>
-                    <span>DBMS</span>
-                    <span>JDBC</span>
-
-                </div>
-
-            </div>
-
-            <div class="skill-card">
-
-                <i class="ri-cloud-line"></i>
-
-                <h3>Cloud & Tools</h3>
-
-                <div class="tech-tags">
-
-                    <span>AWS</span>
-                    <span>Git</span>
-                    <span>GitHub</span>
-                    <span>VS Code</span>
-                    <span>Maven</span>
-                    <span>Tableau</span>
-                    <span>MS Excel</span>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-<!--================ EXPERIENCE ================-->
-
-<section id="experience" class="experience section">
-
-    <div class="container">
-
-        <div class="section-title">
-
-            <h2>Experience</h2>
-
-            <span></span>
-
-        </div>
-
-        <div class="timeline">
-
-            <div class="timeline-item">
-
-                <div class="timeline-dot"></div>
-
-                <div class="timeline-content">
-
-                    <h3>Data Analytics Intern</h3>
-
-                    <h4>Jyesta Corporate Entity</h4>
-
-                    <span>September 2025 – November 2025</span>
-
-                    <p>
-
-                        Worked on data cleaning, dataset analysis,
-                        report generation and visualization.
-                        Gained practical exposure to analytics
-                        workflows and business insights.
-
-                    </p>
-
-                </div>
-
-            </div>
-
-            <div class="timeline-item">
-
-                <div class="timeline-dot"></div>
-
-                <div class="timeline-content">
-
-                    <h3>B.Tech Information Technology</h3>
-
-                    <h4>K.N. Modi Institute of Engineering & Technology</h4>
-
-                    <span>2023 – 2027</span>
-
-                    <p>
-
-                        Pursuing Information Technology with focus on
-                        Software Development,
-                        Web Technologies,
-                        DBMS,
-                        Cloud Computing
-                        and Data Analytics.
-
-                    </p>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-<!--================ PROJECTS ================-->
-
-<section id="projects" class="projects section">
-
-    <div class="container">
-
-        <div class="section-title">
-
-            <h2>Featured Projects</h2>
-
-            <span></span>
-
-        </div>
-
-        <div class="project-grid">
-
-            <div class="project-card">
-
-                <div class="project-number">
-
-                    01
-
-                </div>
-
-                <h3>
-
-                    Expense Tracker System
-
-                </h3>
-
-                <p>
-
-                    Desktop application built using Core Java,
-                    MySQL,
-                    JDBC and Maven for managing income,
-                    expenses,
-                    reminders,
-                    budgets
-                    and payment history.
-
-                </p>
-
-                <div class="project-tech">
-
-                    <span>Java</span>
-                    <span>MySQL</span>
-                    <span>JDBC</span>
-                    <span>Maven</span>
-
-                </div>
-
-            </div>
-
-            <div class="project-card">
-
-                <div class="project-number">
-
-                    02
-
-                </div>
-
-                <h3>
-
-                    Weather Application
-
-                </h3>
-
-                <p>
-
-                    Responsive weather application using
-                    OpenWeather API
-                    that displays real-time weather,
-                    humidity,
-                    wind speed
-                    and temperature.
-
-                </p>
-
-                <div class="project-tech">
-
-                    <span>HTML</span>
-                    <span>CSS</span>
-                    <span>JavaScript</span>
-                    <span>API</span>
-
-                </div>
-
-            </div>
-
-            <div class="project-card">
-
-                <div class="project-number">
-
-                    03
-
-                </div>
-
-                <h3>
-
-                    Portfolio Website
-
-                </h3>
-
-                <p>
-
-                    Fully responsive personal portfolio
-                    showcasing projects,
-                    certifications,
-                    technical skills
-                    and achievements.
-
-                </p>
-
-                <div class="project-tech">
-
-                    <span>HTML</span>
-                    <span>CSS</span>
-                    <span>JavaScript</span>
-
-                </div>
-
-            </div>
-
-            <div class="project-card">
-
-                <div class="project-number">
-
-                    04
-
-                </div>
-
-                <h3>
-
-                    Annual Sales Data Analysis
-
-                </h3>
-
-                <p>
-
-                    Performed data cleaning,
-                    visualization
-                    and exploratory data analysis
-                    using Python,
-                    Pandas
-                    and Matplotlib.
-
-                </p>
-
-                <div class="project-tech">
-
-                    <span>Python</span>
-                    <span>Pandas</span>
-                    <span>Matplotlib</span>
-                    <span>Excel</span>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-<!--================ CERTIFICATIONS START HERE ================-->
-<!--================ CERTIFICATIONS ================-->
-
-<section id="certifications" class="certifications section">
-
-    <div class="container">
-
-        <div class="section-title">
-
-            <h2>Certifications</h2>
-
-            <span></span>
-
-        </div>
-
+      </div>
+    </section>
+
+    <section id="certifications" class="section section-shell">
+      <div class="container">
+        <div class="section-heading reveal"><p class="eyebrow">CONTINUOUS LEARNING</p><h2>Courses & <span class="gradient-text">certifications.</span></h2><p class="section-subtitle">A few learning milestones from my technical journey.</p></div>
         <div class="certificate-grid">
-
-            <div class="certificate-card">
-                <i class="ri-award-line"></i>
-                <h3>AWS Certified Cloud Practitioner (CLF-C02)</h3>
-                <p>Amazon Web Services</p>
-            </div>
-
-            <div class="certificate-card">
-                <i class="ri-code-box-line"></i>
-                <h3>Python Programming</h3>
-                <p>Udemy</p>
-            </div>
-
-            <div class="certificate-card">
-                <i class="ri-html5-line"></i>
-                <h3>HTML & CSS Bootcamp</h3>
-                <p>LetsUpgrade</p>
-            </div>
-
-            <div class="certificate-card">
-                <i class="ri-shield-check-line"></i>
-                <h3>Tata Cybersecurity Analyst Job Simulation</h3>
-                <p>Forage</p>
-            </div>
-
-            <div class="certificate-card">
-                <i class="ri-line-chart-line"></i>
-                <h3>Deloitte Australia Data Analytics Job Simulation</h3>
-                <p>Forage</p>
-            </div>
-
-            <div class="certificate-card">
-                <i class="ri-database-2-line"></i>
-                <h3>GenAI Powered Data Analytics Job Simulation</h3>
-                <p>Tata (Forage)</p>
-            </div>
-
+          <article class="certificate-card surface-card reveal"><i class="ri-award-line"></i><div><h3>AWS Certified Cloud Practitioner (CLF-C02)</h3><p>Amazon Web Services</p></div></article>
+          <article class="certificate-card surface-card reveal reveal-delay"><i class="ri-code-box-line"></i><div><h3>Python Programming</h3><p>Udemy</p></div></article>
+          <article class="certificate-card surface-card reveal"><i class="ri-html5-line"></i><div><h3>HTML & CSS Bootcamp</h3><p>LetsUpgrade</p></div></article>
+          <article class="certificate-card surface-card reveal reveal-delay"><i class="ri-shield-check-line"></i><div><h3>Tata Cybersecurity Analyst Job Simulation</h3><p>Forage</p></div></article>
+          <article class="certificate-card surface-card reveal"><i class="ri-line-chart-line"></i><div><h3>Deloitte Australia Data Analytics Job Simulation</h3><p>Forage</p></div></article>
+          <article class="certificate-card surface-card reveal reveal-delay"><i class="ri-database-2-line"></i><div><h3>GenAI Powered Data Analytics Job Simulation</h3><p>Tata (Forage)</p></div></article>
         </div>
+        <p class="project-footnote"><i class="ri-information-line"></i> Certificate-view links can be attached when the certificate files or URLs are available.</p>
+      </div>
+    </section>
 
-    </div>
-
-</section>
-
-<!--================ CONTACT ================-->
-
-<section id="contact" class="contact section">
-
-    <div class="container">
-
-        <div class="section-title">
-
-            <h2>Let's Connect</h2>
-
-            <span></span>
-
+    <section id="contact" class="section section-tinted section-shell">
+      <div class="container">
+        <div class="section-heading reveal"><p class="eyebrow">SAY HELLO</p><h2>Have something in <span class="gradient-text">mind?</span></h2><p class="section-subtitle">I'm interested in internship opportunities, collaborations, and exciting software development projects.</p></div>
+        <div class="contact-layout">
+          <div class="contact-info surface-card reveal"><span class="card-kicker">GET IN TOUCH</span><h3>Let's create<br>something meaningful.</h3><p>Feel free to reach out. I'd be happy to connect and discuss ideas, opportunities, or projects.</p><a class="contact-link" href="mailto:drishtygarg18@gmail.com"><i class="ri-mail-line"></i> drishtygarg18@gmail.com <i class="ri-arrow-up-right-line"></i></a><div class="contact-location"><i class="ri-map-pin-line"></i> Muradnagar, Ghaziabad, Uttar Pradesh</div><div class="contact-socials"><a href="https://github.com/Drishtygarg" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="ri-github-fill"></i></a><a href="https://www.linkedin.com/in/drishty-garg-25637031d" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="ri-linkedin-box-fill"></i></a></div></div>
+          <form class="contact-form surface-card reveal reveal-delay" id="contact-form"><div class="form-heading"><h3>Send a message</h3><p>This opens your email app with the message filled in.</p></div><label for="contact-name">Your name</label><input id="contact-name" name="name" type="text" placeholder="Enter your name" required><label for="contact-email">Your email</label><input id="contact-email" name="email" type="email" placeholder="Enter your email" required><label for="contact-subject">Subject</label><input id="contact-subject" name="subject" type="text" placeholder="What is this about?" required><label for="contact-message">Message</label><textarea id="contact-message" name="message" rows="5" placeholder="Write your message..." required></textarea><button class="btn btn-primary" type="submit">Prepare email <i class="ri-send-plane-line"></i></button><p class="form-note" id="form-note" role="status" aria-live="polite"></p></form>
         </div>
+      </div>
+    </section>
+  </main>
 
-        <div class="contact-container">
-
-            <div class="contact-info">
-
-                <h3>Get In Touch</h3>
-
-                <p>
-                    I'm always interested in internship opportunities,
-                    collaborations, and exciting software development
-                    projects. Feel free to reach out!
-                </p>
-
-                <div class="contact-item">
-
-                    <i class="ri-mail-line"></i>
-
-                    <span>
-                        drishtygarg18@gmail.com
-                    </span>
-
-                </div>
-
-                <div class="contact-item">
-
-                    <i class="ri-phone-line"></i>
-
-                    <span>
-                        +91 7457083077
-                    </span>
-
-                </div>
-
-                <div class="contact-item">
-
-                    <i class="ri-map-pin-line"></i>
-
-                    <span>
-                        Muradnagar, Ghaziabad, Uttar Pradesh
-                    </span>
-
-                </div>
-
-            </div>
-
-            <form class="contact-form">
-
-                <input
-                    type="text"
-                    placeholder="Your Name"
-                    required>
-
-                <input
-                    type="email"
-                    placeholder="Your Email"
-                    required>
-
-                <input
-                    type="text"
-                    placeholder="Subject"
-                    required>
-
-                <textarea
-                    rows="6"
-                    placeholder="Write your message..."
-                    required></textarea>
-
-                <button
-                    class="btn primary"
-                    type="submit">
-
-                    Send Message
-
-                </button>
-
-            </form>
-
-        </div>
-
-    </div>
-
-</section>
-
-<!--================ FOOTER ================-->
-
-<footer class="footer">
-
-    <div class="container">
-
-        <div class="footer-content">
-
-            <h2>
-
-                Drishty Garg
-
-            </h2>
-
-            <p>
-
-                Software Developer • Web Developer • Java Developer
-
-            </p>
-
-            <div class="footer-social">
-
-                <a
-                    href="https://github.com/Drishtygarg"
-                    target="_blank">
-
-                    <i class="ri-github-fill"></i>
-
-                </a>
-
-                <a
-                    href="https://www.linkedin.com/in/drishty-garg-25637031d"
-                    target="_blank">
-
-                    <i class="ri-linkedin-fill"></i>
-
-                </a>
-
-                <a
-                    href="mailto:drishtygarg18@gmail.com">
-
-                    <i class="ri-mail-fill"></i>
-
-                </a>
-
-            </div>
-
-            <p class="copyright">
-
-                © 2026 Drishty Garg.
-                All Rights Reserved.
-
-            </p>
-
-        </div>
-
-    </div>
-
-</footer>
-
-<!--================ SCROLL TO TOP ================-->
-
-<button id="scrollTop">
-
-    <i class="ri-arrow-up-line"></i>
-
-</button>
-
-<!--================ JAVASCRIPT ================-->
-
-<script src="script.js"></script>
-
+  <footer class="footer"><div class="container footer-inner"><a class="logo" href="#home">Drishty Garg<span>.</span></a><p>Designed & built with curiosity by Drishty Garg.</p><span>© 2026</span></div></footer>
+  <button id="scrollTop" class="scroll-top" type="button" aria-label="Scroll to top"><i class="ri-arrow-up-line"></i></button>
+  <script src="script.js"></script>
 </body>
 </html>
